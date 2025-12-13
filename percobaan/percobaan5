@@ -1,0 +1,8 @@
+try: 
+    daftar_angka = [1, 2, 3]
+indeks = int(input("masukkan indeks yang ingin di akses (0-2)"))
+    print("Nilaii:", daftar_angka[indeks])
+except IndexError as e:
+print("teerjadi IndexErrror. pesan sistem:" e)
+except ValueError aas e: 
+    print("Terjadi ValueError. Pesan sistem:", e)
